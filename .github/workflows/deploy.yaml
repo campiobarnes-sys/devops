@@ -12,7 +12,7 @@ env:
   PRIVATE_SSH_KEY: ${{ secrets.AWS_SSH_KEY_PRIVATE }}
   PUBLIC_SSH_KEY: ${{ secrets.AWS_SSH_KEY_PUBLIC }}
   AWS_DEFAULT_REGION: us-east-1
-
+  AWS_REGION: us-east-1
 jobs:
   deploy-infra:
     runs-on: ubuntu-latest
